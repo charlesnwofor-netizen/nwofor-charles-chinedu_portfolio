@@ -264,6 +264,34 @@ header nav {
 
 }
 
+.all-projects{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.all-fullstack-projects{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.all-ai-projects{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+
 .project-list{
     width: 100%;
     display: grid;
@@ -344,6 +372,59 @@ header nav {
     border-radius: 10px;
     font-size: 0.8rem;
 
+}
+
+
+
+.ai-projects{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.video-card{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    gap:1rem;
+}
+
+.video-card video{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.content{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.content h4{
+    text-align: center;
+}
+
+.video-card .buttons a{
+    display: inline-block;
+    margin: 0 1rem;
+    padding: 0.3rem 0.8rem;
+
+    background-color: #5C766D;
+    color: white;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+
+.video-card .buttons{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
 }
 
 
@@ -510,6 +591,14 @@ footer p{
         grid-template-columns: repeat(2,1fr);
         grid-template-rows: repeat(2,auto);
     }
+
+    .ai-projects{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,auto);
+    }
+
+    
 }
 
 
@@ -541,6 +630,24 @@ footer p{
     .project-list{
         grid-template-columns: repeat(4,1fr);
         grid-template-rows: auto;
+    }
+
+
+     .ai-projects{
+        display:grid;
+        grid-template-columns: repeat(4,1fr);
+        grid-template-rows: auto;
+        gap: 1rem;
+    }
+
+    .video-card{
+        gap: 1rem;
+       
+    }
+
+    
+    .content{
+        gap: 1 rem;
     }
 
     /* CONTACT SECTION */
